@@ -16,4 +16,4 @@ After every game session, the player's performance is analyzed and summarized us
 
 Based on these metrics, the LLM (Llama 3.2 1B via Ollama) generates personalized feedback, highlights strengths, identifies areas for improvement, and provides motivational tips for future practice.
 
-Find the demo in the assests.
+Find the demo in the assests folder.
